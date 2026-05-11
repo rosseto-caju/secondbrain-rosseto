@@ -1,0 +1,71 @@
+# secondbrain-rosseto
+
+> Plugin Cowork e Claude Code que entrega um Second Brain pronto pra instalar. Memória persistente em 4 tipos, estrutura de pastas tipadas com regras de roteamento, skills locais que executam fluxos repetitivos, e scheduled tasks que mantêm o sistema vivo.
+
+**Versão:** 0.1.0 (em iteração)
+**Autor:** Rafael Rosseto, Head de Tecnologia, Jornada do Operador, CAJU
+**Acompanha o [Cookbook Second Brain Rosseto](https://www.notion.so/35c560483c028119b5fbe0e133829bd5)** (Pílulas 3 a 8 referenciam este plugin como `Mão na massa`)
+
+## O que este plugin faz
+
+Quando você instala, ele te dá em 30 minutos:
+
+1. **Estrutura de pastas** com regras de roteamento explícitas (`Conhecimento/`, `_Inbox/`, `_Briefings/`, `Deliverables/`, `Drafts/`, `_Templates/`, `_Logs/`, `skills/`).
+2. **Sistema de memória em 4 tipos** (user, project, feedback, reference) com `MEMORY.md` como índice.
+3. **7 skills locais** prontas para invocar (second-brain-init, memory-init, memory-add, expand-meeting-generic, md-converter, living-note-refactor, hiring-interview).
+4. **6 scheduled tasks** (4 como template, 2 prontas) que mantêm o sistema operando sozinho.
+5. **Documentação** completa de setup, arquitetura, migração e limitações.
+
+O resultado é o esqueleto operacional. O conteúdo (suas memórias, suas notas vivas, suas customizações) você constrói usando, ao longo das pílulas do cookbook.
+
+## Setup em 30 minutos
+
+Veja [`docs/setup.md`](docs/setup.md) para passo a passo com prints. Resumo:
+
+```bash
+# 1. Clonar o repo
+git clone https://github.com/rosseto-caju/secondbrain-rosseto
+
+# 2. Instalar como plugin Cowork
+# (no app Cowork: Settings > Plugins > Install from local)
+
+# 3. Rodar a skill de inicialização
+"roda o second-brain-init"
+
+# 4. Pronto. Estrutura criada, primeira memória user pronta pra editar.
+```
+
+A primeira coisa que você vai querer fazer depois é editar `MEMORY.md` e a memória user inicial pra refletir quem você é.
+
+## Princípios de design (importam pra você decidir o que customizar)
+
+- **Header-only com expand on-demand:** nunca baixa conteúdo grande pra dentro do contexto da IA antes de precisar.
+- **Stack atual + IA antes de ferramenta nova:** o plugin opera sobre o que você já tem (Notion, Slack, Drive), não substitui.
+- **Pastas tipadas com regras explícitas:** cada pasta tem dono e ciclo de vida documentados.
+- **Frontmatter primeiro, detalhe pontual via id:** notas vivas usam YAML topo + ids estáveis em H2 pra reduzir custo de leitura em 75 a 80%.
+
+Detalhes em [`docs/architecture.md`](docs/architecture.md).
+
+## O que este plugin NÃO faz
+
+Não substitui Notion, Obsidian, Confluence ou Drive. Opera por cima deles.
+Não tem conector Gmail nativo (use o conector Cowork oficial separado).
+Não vem com integrações específicas de empresa (filtros Gmail, projetos Jira, etc). Esses são casos a customizar você mesmo.
+Não cuida de segurança ou privacidade dos seus dados além das permissões que o Cowork já configura. Você é responsável pelo que salva e onde.
+Não funciona sem Claude Code ou Cowork instalado.
+
+Detalhes em [`docs/limitations.md`](docs/limitations.md).
+
+## Como contribuir
+
+Issue tracker e PRs aceitos. Padrão de commit: imperativo, em pt-BR ou en. Padrão de skill nova: SKILL.md no formato Anthropic, sem refs a contexto privado, com exemplo de uso.
+
+## Licença
+
+MIT. Veja [`LICENSE`](LICENSE).
+
+## Origem
+
+Este plugin foi extraído do Second Brain pessoal de Rafael Rosseto, construído em 2 meses como Head de Tecnologia na CAJU. As skills aqui foram despersonalizadas: removidas referências a CAJU, JOCA, projetos Jira específicos, e contexto privado. As versões CAJU-específicas (report-squad, report-head-jocca, digest-email-joca) ficaram fora do plugin e aparecem como cases ilustrativos no cookbook.
+
+Se algo do plugin parece ainda específico demais, abra issue. A meta é universalidade.

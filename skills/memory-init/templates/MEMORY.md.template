@@ -1,0 +1,23 @@
+# Memory Index
+
+Este é o índice de memórias persistentes do seu Second Brain. Cada linha aponta pra um arquivo individual em `memory/`.
+
+**Padrão de linha:** `- [titulo](caminho.md): descrição em uma linha`
+
+**Limite:** mantenha o índice sob 200 linhas. Se passar disso, é sinal de que tem memória demais e algumas precisam ser consolidadas ou aposentadas.
+
+## User
+
+- [user_{{OWNER_SLUG}}.md](memory/user_{{OWNER_SLUG}}.md): perfil profissional estável de {{OWNER_NAME}}.
+
+## Project
+
+- [project_exemplo.md](memory/project_exemplo.md): template inicial. Renomeie e edite quando começar seu primeiro projeto.
+
+## Feedback
+
+- [feedback_exemplo.md](memory/feedback_exemplo.md): template inicial. Renomeie e edite quando salvar sua primeira regra de comportamento da IA.
+
+## Reference
+
+- [reference_exemplo.md](memory/reference_exemplo.md): template inicial. Renomeie e edite quando registrar seu primeiro ponteiro externo.

@@ -1,0 +1,47 @@
+---
+name: <Nome curto do projeto ou iniciativa>
+description: <Uma linha descrevendo o projeto e por que ele importa>
+type: project
+---
+
+**Renomeie este arquivo pra `project_<slug>.md` antes de começar a usar.**
+
+## Why
+
+Por que esse projeto existe. Que problema ele resolve. Quem pediu ou decidiu fazer.
+
+## How to apply
+
+Como esse projeto se conecta ao seu trabalho recorrente. O que muda na sua agenda, nas suas decisões, nas suas conversas por causa dele.
+
+## Status atual
+
+**Última atualização:** YYYY-MM-DD
+
+Estado mutável. Liste o que está pegando fogo ou em fase ativa de execução.
+
+## Decisões tomadas
+
+Cronológico, com data ISO.
+
+- **YYYY-MM-DD:** decisão X, motivada por Y.
+- **YYYY-MM-DD:** decisão Z, motivada por W.
+
+## Pendências
+
+O que precisa ser decidido ou executado próximo. Use checkbox.
+
+- [ ] Pendência 1
+- [ ] Pendência 2
+
+## Pessoas envolvidas
+
+Citar por função, não nome se for público. Por nome se for memória pessoal interna.
+
+## Riscos e bloqueios
+
+Coisas que podem fazer o projeto descarrilhar.
+
+## Quando aposentar
+
+Esta memória é descartada quando o projeto encerra e o histórico já estiver em outro lugar (relatório final, doc no Notion, etc).

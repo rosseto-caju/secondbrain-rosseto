@@ -1,0 +1,31 @@
+<workspace>/
+├── 00_Dashboard.html
+├── _Decisoes_Abertas.md
+├── README.md
+├── MEMORY.md
+│
+├── Conhecimento/
+│
+├── _Briefings/
+│   ├── Sintese_Mensal/
+│   └── _Arquivo/
+│
+├── _Inbox/
+│   ├── Processados/
+│   └── Reunioes/
+│
+├── _Logs/
+│
+├── Deliverables/
+│
+├── Drafts/
+│
+├── _Templates/
+│
+├── memory/
+│   ├── user_<owner_slug>.md
+│   ├── project_exemplo.md
+│   ├── feedback_exemplo.md
+│   └── reference_exemplo.md
+│
+└── skills/

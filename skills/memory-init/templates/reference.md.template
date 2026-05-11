@@ -1,0 +1,37 @@
+---
+name: <Nome do recurso externo>
+description: <Uma linha que descreve o que é e por que importa>
+type: reference
+---
+
+**Renomeie este arquivo pra `reference_<slug>.md` antes de começar a usar.**
+
+## O que é
+
+Descrição curta do recurso. Pode ser doc, URL, sistema externo, ID de conector, perfil de stakeholder, etc.
+
+## Localização
+
+- **URL/Path:** <link ou caminho>
+- **ID** (se aplicável): <id estável que skills podem usar>
+- **Acesso:** público / interno / pessoal
+
+## Por que importa
+
+Quando essa referência é consultada. Qual decisão ou execução depende dela.
+
+## Skills que dependem desta referência
+
+Liste as skills que esperam encontrar este reference no índice. Quando você renomear ou aposentar este reference, esses lugares precisam ser atualizados.
+
+## Quando atualizar
+
+Sempre que o recurso muda de localização ou conteúdo material. Se a URL morrer, atualizar ou aposentar.
+
+## Tipos comuns de reference memory
+
+- **Doc canônico:** Notion, Confluence, Drive
+- **Recurso externo:** site, API, repositório
+- **Identificador de conector:** Drive folder ID, Slack channel ID, Notion page ID
+- **Perfil de stakeholder:** documento privado com perfil de pessoa importante (cuidado com exposição)
+- **Branding:** paleta, tipografia, regras visuais da empresa

@@ -1,0 +1,53 @@
+---
+name: {{OWNER_NAME}} - Perfil Profissional
+description: Perfil estável de {{OWNER_NAME}}. Como pensa, como prefere ser tratado por IA, contexto profissional.
+type: user
+---
+
+# {{OWNER_NAME}}
+
+**Edite este arquivo com seu perfil real. Os campos abaixo são guias, não regras.**
+
+## Papel atual
+
+- Cargo: {{OWNER_ROLE}}
+- Empresa: {{OWNER_COMPANY}}
+- Início: {{OWNER_START_DATE}}
+- Reporta para: <nome ou cargo>
+- Pares: <pessoas no mesmo nível>
+
+## Como penso
+
+Substitua pelo seu perfil cognitivo real. Sugestões de frameworks pra ancorar:
+
+- **CliftonStrengths Top 5:** se você fez o teste, liste aqui.
+- **DISC:** seu perfil dominante.
+- **MBTI ou similar:** se tiver feito.
+- **Estilo de decisão:** analítico vs intuitivo, devagar com dados vs rápido com instinto.
+
+## Como trabalhar comigo
+
+Regras concretas pra IA seguir nas conversas. Exemplos:
+
+- Sempre traga dados antes de recomendar.
+- Apresente cenários alternativos quando a decisão não for trivial.
+- Não use travessão.
+- Mostre o caminho antes da conclusão.
+- Não me pressione a decidir sem dados.
+
+## Estilo de liderança
+
+Como você lidera time, se for líder. Como você opera em time, se for IC.
+
+## Contexto recorrente
+
+Coisas que aparecem em quase toda conversa de trabalho que você quer que a IA já saiba:
+
+- Times com quem trabalha
+- Cadências importantes (sprint, comitês)
+- Projetos em andamento
+- Stakeholders críticos
+
+## Como atualizar
+
+Esta memória é foto, não vídeo. Revise a cada 3 meses ou quando algo no seu papel mudar.

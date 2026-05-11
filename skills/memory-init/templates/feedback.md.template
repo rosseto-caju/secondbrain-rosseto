@@ -1,0 +1,39 @@
+---
+name: <Regra de comportamento, descritiva e curta>
+description: <Uma linha que descreve a regra e quando ela se aplica>
+type: feedback
+---
+
+**Renomeie este arquivo pra `feedback_<slug>.md` antes de começar a usar.**
+
+## Regra
+
+Uma frase clara descrevendo o que a IA deve fazer ou evitar.
+
+Exemplo: "Nunca usar travessão em nenhum texto, pois é marcador reconhecível de texto gerado por IA. Substituir por vírgula, ponto ou dois pontos."
+
+## Why
+
+A razão por trás da regra. De onde ela veio. Qual situação específica fez você criar essa regra. Sem o "Why", a IA não consegue julgar casos de borda.
+
+Exemplo: "Em 02/05/2026, recebi feedback de um colega que detectou texto gerado por IA pelo uso excessivo de travessão. Decidi adotar regra dura."
+
+## How to apply
+
+Quando essa regra é acionada. Em qual contexto a IA deve seguir essa regra. Se há exceções, listar.
+
+Exemplo:
+1. Em qualquer texto que eu vou usar pra mandar pra outra pessoa (Slack, e-mail, doc).
+2. Em rascunhos internos também, pra não criar inconsistência.
+3. Substituir travessão por: vírgula, ponto, dois pontos, parênteses, ou reescrever.
+
+## Como atualizar
+
+Feedback memory é descartável quando a regra deixa de fazer sentido (mudança de contexto, ferramenta nova, etc).
+
+## Tipos comuns de feedback memory
+
+- **Correção:** depois que a IA fez algo errado e você corrigiu.
+- **Validação:** depois que a IA fez uma escolha não óbvia que você aceitou (importante registrar pra IA não reverter).
+- **Restrição:** algo que a IA nunca deve fazer.
+- **Estilo:** preferência de tom, formato, estrutura.

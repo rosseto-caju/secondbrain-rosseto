@@ -1,0 +1,54 @@
+# Second Brain de {{OWNER_NAME}}
+
+Espaço pessoal operado por IA, criado em {{INIT_DATE}} a partir do plugin `secondbrain-rosseto` v{{PLUGIN_VERSION}}.
+
+## Estrutura de pastas
+
+| Pasta | Para que serve |
+|---|---|
+| `Conhecimento/` | Notas vivas, padrão frontmatter + ids estáveis. |
+| `_Briefings/` | Briefings diários, preps de 1:1, sínteses semanais e mensais. |
+| `_Inbox/` | Drop zone de arquivos brutos. Processados sobem pra `Conhecimento/` ou são arquivados. |
+| `_Logs/` | Registros cronológicos de scheduled tasks e operações. |
+| `Deliverables/` | Artefatos prontos para circulação externa (PPTX, DOCX, HTML executivo). |
+| `Drafts/` | Documentos em iteração ativa. |
+| `_Templates/` | Templates ativos. Os mortos migram pra `_Templates/_Arquivo_AAAA-QN/`. |
+| `memory/` | Memórias persistentes em 4 tipos (user, project, feedback, reference). Indexadas no MEMORY.md. |
+| `skills/` | Skills locais customizadas suas. |
+
+## Regras de roteamento
+
+1. Deliverable pronto (PPTX, DOCX, HTML executivo) → `Deliverables/`
+2. Documento em construção → `Drafts/`
+3. Briefing, prep, síntese → `_Briefings/`
+4. Nota analítica permanente → atualiza arquivo em `Conhecimento/` (não cria novo)
+5. Template fonte de skill → `_Templates/`
+6. Output de execução de skill → `Deliverables/` ou subpasta `reports/`
+
+Único arquivo legítimo na raiz: `00_Dashboard.html`, `_Decisoes_Abertas.md`, `README.md`, `MEMORY.md`. Qualquer outro é desvio.
+
+## Memória
+
+Veja [`MEMORY.md`](MEMORY.md) na raiz pra índice das suas memórias persistentes. Adicione com a skill `memory-add`.
+
+## Skills disponíveis
+
+Skills do plugin secondbrain-rosseto v{{PLUGIN_VERSION}}:
+- `second-brain-init` (rodada uma vez)
+- `memory-init`, `memory-add`
+- `expand-meeting-generic`
+- `md-converter`
+- `living-note-refactor`
+- `tech-interview`
+
+Skills custom suas vão em `skills/` à medida que você criar.
+
+## Scheduled tasks
+
+Veja `Documents/Claude/Scheduled/` (fora deste workspace) pra ver as scheduled tasks ativas. Tasks padrão do plugin estão configuradas como template, ative as que fazem sentido pro seu uso.
+
+## Próximos passos
+
+1. Edite `memory/user_{{OWNER_SLUG}}.md` com seu perfil real (cargo, estilo de comunicação, preferências).
+2. Crie suas primeiras memórias project, feedback e reference rodando `memory-add`.
+3. Siga o [Cookbook Second Brain](https://www.notion.so/35c560483c028119b5fbe0e133829bd5) a partir da Pílula 3 pra construir as próximas camadas.
