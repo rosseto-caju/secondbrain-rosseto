@@ -20,19 +20,28 @@ O resultado é o esqueleto operacional. O conteúdo (suas memórias, suas notas 
 
 ## Setup em 30 minutos
 
-Veja [`docs/setup.md`](docs/setup.md) para passo a passo com prints. Resumo:
+Veja [`docs/setup.md`](docs/setup.md) para passo a passo com prints. Resumo em 2 caminhos:
+
+### Caminho A, sem GitHub (recomendado pra maioria, Mac e Windows)
+
+1. Baixe o ZIP do plugin pela página de releases:
+   - Acesse https://github.com/rosseto-caju/secondbrain-rosseto/releases/tag/v0.1.0
+   - Baixe o asset `secondbrain-rosseto-0.1.0.plugin` (40KB).
+   - Ou clique no botão verde **Code → Download ZIP** na home do repo.
+2. Extraia o arquivo no seu computador.
+3. Abra o Cowork desktop → Settings → Plugins → **Install from local** → selecione a pasta extraída.
+4. Dentro do Cowork, peça: `roda o second-brain-init`.
+5. Pronto. Estrutura criada, primeira memória user pronta pra editar.
+
+Não precisa de conta GitHub, git instalado, nem terminal. Funciona igual no Mac e no Windows.
+
+### Caminho B, com git (avançado)
+
+Pra quem é dev e quer acompanhar updates futuros via pull:
 
 ```bash
-# 1. Clonar o repo
 git clone https://github.com/rosseto-caju/secondbrain-rosseto
-
-# 2. Instalar como plugin Cowork
-# (no app Cowork: Settings > Plugins > Install from local)
-
-# 3. Rodar a skill de inicialização
-"roda o second-brain-init"
-
-# 4. Pronto. Estrutura criada, primeira memória user pronta pra editar.
+# Depois: instale via Cowork apontando pra essa pasta, mesmo passo 3 do Caminho A.
 ```
 
 A primeira coisa que você vai querer fazer depois é editar `MEMORY.md` e a memória user inicial pra refletir quem você é.
