@@ -6,6 +6,26 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), e as v
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-05-11
+
+Patch de empacotamento, motivado por falha de instalação no Cowork desktop.
+
+### Fixed
+
+- **Estrutura do plugin agora segue o formato oficial do Cowork:**
+  - `plugin.json` movido pra `.claude-plugin/plugin.json` (era na raiz, formato inválido)
+  - Pacote distribuído como `.plugin` no formato ZIP (era tar.gz, formato inválido)
+- v0.1.1 falhava na instalação com erro "File is not a valid plugin archive". v0.1.2 corrige.
+
+### Changed
+
+- Sem mudanças funcionais nas skills ou scheduled tasks. Conteúdo idêntico ao v0.1.1.
+
+### Notes
+
+- Versão recomendada de instalação: **v0.1.2 em diante**. Releases anteriores (0.1.0, 0.1.1) não instalam no Cowork pela validação de schema do plugin archive.
+- Origem do bug: o formato `.plugin` esperado pelo Cowork é ZIP com `.claude-plugin/plugin.json` interno. Skill `cowork-plugin-management:create-cowork-plugin` esclareceu o schema oficial.
+
 ## [0.1.1] - 2026-05-11
 
 Patch de segurança motivado por smoke test interno.
