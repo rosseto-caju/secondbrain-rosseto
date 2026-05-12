@@ -1,6 +1,6 @@
 {
   "name": "secondbrain-rosseto",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Plugin Cowork e Claude Code que entrega um Second Brain pronto pra instalar: memória persistente em 4 tipos, estrutura de pastas tipadas com regras de roteamento, skills locais que executam fluxos repetitivos. Acompanha o Cookbook Second Brain de Rafael Rosseto.",
   "author": {
     "name": "Rafael Rosseto"

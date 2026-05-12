@@ -6,6 +6,19 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), e as v
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-05-12
+
+Patch de segurança no `memory-add`, motivado por smoke test em uso real.
+
+### Fixed
+
+- **`memory-add` agora pede confirmação explícita antes de salvar.** A v0.1.3 criava memórias sem dry-run, violando o princípio "as skills nunca tocam o que você já tem sem permissão". v0.1.4 adiciona Passo 3 obrigatório com plano detalhado (tipo, slug, caminho destino, preview do conteúdo, linha que vai pro índice) e pergunta "s/N". Sem confirmação, parar.
+
+### Notes
+
+- Bug encontrado durante smoke test do Rosseto em 12/05/2026. Skill criou memória sem pedir confirmação, comportamento divergente da `second-brain-init` e `memory-init` que pedem.
+- Princípio reforçado: TODAS as skills que escrevem em disco têm dry-run + confirmação como default.
+
 ## [0.1.3] - 2026-05-11
 
 Patch de schema-compliance. v0.1.2 ainda falhava na validação por campos não-padrão no plugin.json e estrutura inválida de pastas.
