@@ -2,7 +2,20 @@
 
 > Plugin Cowork e Claude Code que entrega um Second Brain pronto pra instalar. Memória persistente em 4 tipos, estrutura de pastas tipadas com regras de roteamento, skills locais que executam fluxos repetitivos, e scheduled tasks que mantêm o sistema vivo.
 
-**Versão:** 0.1.0 (em iteração)
+## Segurança por design
+
+**As skills nunca tocam o que você já tem.** É o princípio do plugin, e está implementado em código, não só na intenção:
+
+- **Modo dry-run default.** Skills mostram primeiro o que vão fazer (lista exata de pastas e arquivos a criar). Só executam após confirmação explícita "s" do usuário.
+- **Detecção de workspace populado.** Antes de qualquer write, a skill inspeciona se a pasta destino já tem conteúdo. Se tem, pula a criação de placeholders e nunca edita seu MEMORY.md.
+- **Idempotência absoluta.** Mesmo no modo apply, se o arquivo já existe, é mantido intacto. Nenhuma skill sobrescreve, deleta, ou move arquivo seu.
+- **Path sempre confirmado.** Antes de operar, a skill mostra qual workspace path vai usar e pede confirmação. Sem confirmação, não escreve nada.
+
+Você pode instalar com a tranquilidade de que rodar `second-brain-init` ou `memory-init` num workspace que já tem suas memórias não vai poluir nada. A skill detecta, reporta, e pula.
+
+Detalhes técnicos em [`docs/safety.md`](docs/safety.md).
+
+**Versão:** 0.1.1 (em iteração)
 **Autor:** Rafael Rosseto, Head de Tecnologia, Jornada do Operador, CAJU
 **Acompanha o [Cookbook Second Brain Rosseto](https://www.notion.so/35c560483c028119b5fbe0e133829bd5)** (Pílulas 3 a 8 referenciam este plugin como `Mão na massa`)
 

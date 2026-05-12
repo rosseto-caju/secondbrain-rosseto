@@ -1,6 +1,6 @@
 {
   "name": "secondbrain-rosseto",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Second Brain operado por IA: memória persistente em 4 tipos, estrutura de pastas tipadas, skills locais e scheduled tasks que mantêm o sistema vivo. Plugin que acompanha o cookbook Second Brain de Rafael Rosseto.",
   "author": {
     "name": "Rafael Rosseto",
@@ -110,6 +110,7 @@
     "setup": "docs/setup.md",
     "architecture": "docs/architecture.md",
     "migration": "docs/migration.md",
-    "limitations": "docs/limitations.md"
+    "limitations": "docs/limitations.md",
+    "safety": "docs/safety.md"
   }
 }

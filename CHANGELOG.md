@@ -6,6 +6,38 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), e as v
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-05-11
+
+Patch de segurança motivado por smoke test interno.
+
+### Added
+
+- Documento `docs/safety.md` com as 4 garantias técnicas do plugin (dry-run, detecção de populado, idempotência, confirmação de path).
+- Seção "Segurança por design" no `README.md`.
+
+### Changed
+
+- `second-brain-init` (v0.1.0 → v0.1.1):
+  - Modo dry-run obrigatório como default. Skill mostra plano antes de qualquer write.
+  - Detecção de estado do workspace (vazio / parcial / populado).
+  - Confirmação explícita do path do workspace antes de operar.
+  - **Em workspace populado: pula criação de memórias placeholder e pula edição do MEMORY.md.**
+- `memory-init` (v0.1.0 → v0.1.1):
+  - Modo dry-run obrigatório como default.
+  - Detecção de `memory/` populado e `MEMORY.md` com entradas curadas. Se detectado, pula tudo.
+  - Confirmação explícita do path do workspace antes de operar.
+
+### Fixed
+
+- Bug latente: a v0.1.0 podia criar placeholders (`project_exemplo.md`, `feedback_exemplo.md`, etc) em workspace que já tinha memórias curadas, e poluir o MEMORY.md com entradas placeholder. v0.1.1 detecta e pula.
+
+### Notes
+
+- Princípio reforçado: "as skills nunca tocam o que você já tem".
+- Sem mudanças em código de outras skills (`memory-add`, `expand-meeting-generic`, `md-converter`, `living-note-refactor`, `hiring-interview`).
+
+
+
 ## [0.1.0] - 2026-05-25
 
 Lançamento inicial. Acompanha a Pílula 3 do Cookbook Second Brain.
