@@ -1,7 +1,6 @@
 ---
 name: memory-init
 description: Cria a estrutura inicial de memória persistente do Second Brain em 4 tipos (user, project, feedback, reference) com templates vazios e MEMORY.md de partida. Segura por design, detecta memória existente e pula criação de placeholders nesse caso. NUNCA sobrescreve.
-version: 0.1.1
 ---
 
 # memory-init

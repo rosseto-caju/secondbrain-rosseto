@@ -1,7 +1,6 @@
 ---
 name: hiring-interview
 description: Automação completa do processo de entrevista de contratação para qualquer área (tecnologia, vendas, marketing, operações, finanças, customer success, produto, design, etc). Use quando precisar (1) triar candidatos comparando CVs em PDF com uma JD, (2) gerar roteiro de entrevista personalizado direto da JD, (3) avaliar candidatos após a entrevista, ou (4) pontuar transcrição de entrevista contra critérios objetivos. Output sempre em HTML interativo com 3 abas.
-version: 0.1.0
 ---
 
 # hiring-interview

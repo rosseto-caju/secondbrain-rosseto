@@ -1,7 +1,6 @@
 ---
 name: expand-meeting-generic
 description: Skill on-demand que processa o conteúdo bruto de UMA transcrição de reunião do Drive (Google Meet, Zoom, ou similar) e gera resumo executivo, decisões, action items, dúvidas em aberto e sinais relevantes. Usa subagente isolado para evitar limite de tokens da sessão principal. Aplica o padrão header-only com expand on-demand.
-version: 0.1.0
 ---
 
 # expand-meeting-generic

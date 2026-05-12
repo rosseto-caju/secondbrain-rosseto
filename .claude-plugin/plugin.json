@@ -1,10 +1,9 @@
 {
   "name": "secondbrain-rosseto",
-  "version": "0.1.1",
-  "description": "Second Brain operado por IA: memória persistente em 4 tipos, estrutura de pastas tipadas, skills locais e scheduled tasks que mantêm o sistema vivo. Plugin que acompanha o cookbook Second Brain de Rafael Rosseto.",
+  "version": "0.1.3",
+  "description": "Plugin Cowork e Claude Code que entrega um Second Brain pronto pra instalar: memória persistente em 4 tipos, estrutura de pastas tipadas com regras de roteamento, skills locais que executam fluxos repetitivos. Acompanha o Cookbook Second Brain de Rafael Rosseto.",
   "author": {
-    "name": "Rafael Rosseto",
-    "context": "Head de Tecnologia, Jornada do Operador, CAJU"
+    "name": "Rafael Rosseto"
   },
   "license": "MIT",
   "homepage": "https://github.com/rosseto-caju/secondbrain-rosseto",
@@ -17,100 +16,5 @@
     "cowork",
     "productivity",
     "knowledge-management"
-  ],
-  "engines": {
-    "cowork": ">=0.1.0",
-    "claude-code": ">=0.1.0"
-  },
-  "skills": [
-    {
-      "id": "second-brain-init",
-      "path": "skills/second-brain-init",
-      "description": "One-shot setup: cria estrutura de pastas inicial e arquivos meta do Second Brain"
-    },
-    {
-      "id": "memory-init",
-      "path": "skills/memory-init",
-      "description": "Cria estrutura inicial de memória (4 tipos) com templates vazios"
-    },
-    {
-      "id": "memory-add",
-      "path": "skills/memory-add",
-      "description": "Adiciona uma nova memória do tipo certo com frontmatter e atualiza o índice MEMORY.md"
-    },
-    {
-      "id": "expand-meeting-generic",
-      "path": "skills/expand-meeting-generic",
-      "description": "Expande transcrição de reunião header-only via subagente isolado, gera 6 seções estruturadas"
-    },
-    {
-      "id": "md-converter",
-      "path": "skills/md-converter",
-      "description": "Converte PDF, DOCX, Google Doc e HTML em markdown limpo antes de processar"
-    },
-    {
-      "id": "living-note-refactor",
-      "path": "skills/living-note-refactor",
-      "description": "Refatora nota existente para padrão frontmatter + ids estáveis, reduzindo custo de consulta"
-    },
-    {
-      "id": "hiring-interview",
-      "path": "skills/hiring-interview",
-      "description": "Triagem de CVs, geração de roteiro de entrevista a partir de JD, scoring de transcrição. Universal: adapta a qualquer área profissional (tech, vendas, marketing, ops, finanças, CS, produto, design)."
-    }
-  ],
-  "scheduledTasks": [
-    {
-      "id": "meeting-ingest-template",
-      "path": "scheduled_tasks/meeting-ingest-template",
-      "cron": "0 7 * * *",
-      "description": "Catálogo header-only diário de transcrições de Drive Meet (template, configurável)"
-    },
-    {
-      "id": "morning-briefing-template",
-      "path": "scheduled_tasks/morning-briefing-template",
-      "cron": "0 8 * * 1-5",
-      "description": "Briefing matinal consolidado de agenda, Slack, Notion, memória (template)"
-    },
-    {
-      "id": "daily-sweep-template",
-      "path": "scheduled_tasks/daily-sweep-template",
-      "cron": "0 22 * * 1-5",
-      "description": "Sweep noturno que atualiza notas vivas (template)"
-    },
-    {
-      "id": "weekly-synthesis-template",
-      "path": "scheduled_tasks/weekly-synthesis-template",
-      "cron": "0 17 * * 5",
-      "description": "Síntese semanal a partir dos briefings da semana (template)"
-    },
-    {
-      "id": "monthly-consolidation",
-      "path": "scheduled_tasks/monthly-consolidation",
-      "cron": "0 7 1 * *",
-      "description": "Consolida briefings antigos pro arquivo, quebra sync_log mensal"
-    },
-    {
-      "id": "quarterly-archive",
-      "path": "scheduled_tasks/quarterly-archive",
-      "cron": "0 7 1 1,4,7,10 *",
-      "description": "Zip do _Inbox/Processados em archive externo trimestral"
-    }
-  ],
-  "templates": [
-    "skills/second-brain-init/templates/pasta-tree-structure.txt",
-    "skills/second-brain-init/templates/README.md.template",
-    "skills/memory-init/templates/MEMORY.md.template",
-    "skills/memory-init/templates/user.md.template",
-    "skills/memory-init/templates/project.md.template",
-    "skills/memory-init/templates/feedback.md.template",
-    "skills/memory-init/templates/reference.md.template"
-  ],
-  "docs": {
-    "setup": "docs/setup.md",
-    "architecture": "docs/architecture.md",
-    "migration": "docs/migration.md",
-    "limitations": "docs/limitations.md",
-    "safety": "docs/safety.md"
-  }
+  ]
 }

@@ -6,6 +6,25 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), e as v
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-05-11
+
+Patch de schema-compliance. v0.1.2 ainda falhava na validação por campos não-padrão no plugin.json e estrutura inválida de pastas.
+
+### Fixed
+
+- **`plugin.json` reescrito como mínimo válido:** apenas `name`, `version`, `description`, `author.name`, `license`, `homepage`, `repository`, `keywords`. Removidos campos inválidos: `engines`, `skills` (array enumerado), `scheduledTasks`, `templates`, `docs`, `author.context`. Skills são descobertas automaticamente pelo Cowork pela pasta `skills/`, não precisam enumeração no manifesto.
+- **Versão removida do frontmatter raiz dos SKILL.md** das 7 skills. Campo `version:` direto não é válido no schema de skill, deveria estar em `metadata:` se necessário.
+- **Pasta `scheduled_tasks/` migrada pra `docs/scheduled-tasks-templates/`:** Cowork só reconhece os componentes oficiais (skills, agents, hooks, MCP, commands). `scheduled_tasks/` quebrava a validação. Os 6 templates de scheduled task seguem disponíveis como documentação consultável.
+
+### Changed
+
+- Sem mudanças funcionais nas skills. Conteúdo idêntico ao v0.1.2.
+
+### Notes
+
+- Versão recomendada de instalação: **v0.1.3 em diante**. Releases anteriores (0.1.0, 0.1.1, 0.1.2) não instalam por validação de schema.
+- Origem dos bugs: schema oficial do Cowork descoberto via skill `cowork-plugin-management:create-cowork-plugin` e `references/component-schemas.md`. Schema é mais minimalista do que eu esperava: manifesto pequeno, componentes auto-descobertos.
+
 ## [0.1.2] - 2026-05-11
 
 Patch de empacotamento, motivado por falha de instalação no Cowork desktop.

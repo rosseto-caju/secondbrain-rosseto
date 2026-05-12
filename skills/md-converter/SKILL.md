@@ -1,7 +1,6 @@
 ---
 name: md-converter
 description: Converte PDF, DOCX, Google Doc e HTML em markdown limpo antes de qualquer tarefa de leitura, análise ou processamento. Use proativamente sempre que o usuário fizer upload ou referenciar documento que não seja .md e que vai ser lido pela IA. Triggers em "converte para markdown", "transforma em md", "lê esse PDF/DOCX", "processa esse Google Doc", ou sempre que arquivo de origem pesado entra no fluxo e eficiência de tokens importa.
-version: 0.1.0
 ---
 
 # md-converter

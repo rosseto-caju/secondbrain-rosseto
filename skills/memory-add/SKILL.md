@@ -1,7 +1,6 @@
 ---
 name: memory-add
 description: Adiciona uma nova memória persistente ao Second Brain do tipo certo (user, project, feedback ou reference) com frontmatter pré-preenchido. Atualiza o índice MEMORY.md automaticamente.
-version: 0.1.0
 ---
 
 # memory-add

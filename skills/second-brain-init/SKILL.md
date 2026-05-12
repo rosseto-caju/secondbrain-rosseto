@@ -1,7 +1,6 @@
 ---
 name: second-brain-init
 description: One-shot setup do Second Brain. Cria a estrutura de pastas inicial, README explicativo na raiz, MEMORY.md esqueleto, e prepara o workspace pra primeira memória ser adicionada. Segura por design, NUNCA toca conteúdo existente. Dry-run obrigatório antes de qualquer write.
-version: 0.1.1
 ---
 
 # second-brain-init

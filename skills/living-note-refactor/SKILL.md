@@ -1,7 +1,6 @@
 ---
 name: living-note-refactor
 description: Refatora uma nota viva existente para o padrão frontmatter YAML + sumário curado + ids estáveis em H2. Reduz custo de consulta de 75 a 80% (mensurado), permitindo que skills leiam o sumário primeiro e localizem seções específicas pelo id sem carregar a nota inteira.
-version: 0.1.0
 ---
 
 # living-note-refactor
